@@ -1,0 +1,3 @@
+Welcome to the MKVhardsub wiki!
+
+This wiki is still empty. Give me some idea what to write here...
